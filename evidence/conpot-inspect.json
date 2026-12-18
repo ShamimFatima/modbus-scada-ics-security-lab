@@ -1,0 +1,241 @@
+[
+    {
+        "Id": "2dbe0ccc7df990774f8a0c403e5ad5a8b4edefe2fc851449592f1a6c1fa70206",
+        "Created": "2026-12-18T09:42:55.352097246Z",
+        "Path": "/home/conpot/.local/bin/conpot",
+        "Args": [
+            "--template",
+            "default",
+            "--logfile",
+            "/var/log/conpot/conpot.log",
+            "-f",
+            "--temp_dir",
+            "/tmp"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 63993,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-18T09:42:55.44597386Z",
+            "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "Image": "sha256:cd93e88d9e44b020db691fc4c75cb29e76b5e90ddbc408aca26e6c78c5646976",
+        "ResolvConfPath": "/var/lib/docker/containers/2dbe0ccc7df990774f8a0c403e5ad5a8b4edefe2fc851449592f1a6c1fa70206/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/2dbe0ccc7df990774f8a0c403e5ad5a8b4edefe2fc851449592f1a6c1fa70206/hostname",
+        "HostsPath": "/var/lib/docker/containers/2dbe0ccc7df990774f8a0c403e5ad5a8b4edefe2fc851449592f1a6c1fa70206/hosts",
+        "LogPath": "/var/lib/docker/containers/2dbe0ccc7df990774f8a0c403e5ad5a8b4edefe2fc851449592f1a6c1fa70206/2dbe0ccc7df990774f8a0c403e5ad5a8b4edefe2fc851449592f1a6c1fa70206-json.log",
+        "Name": "/conpot",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "docker-default",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": null,
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "scadanet",
+            "PortBindings": {
+                "5020/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "5020"
+                    }
+                ],
+                "8800/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "8800"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "unless-stopped",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                24,
+                72
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": [],
+            "DnsSearch": [],
+            "ExtraHosts": null,
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": [],
+            "BlkioDeviceReadBps": [],
+            "BlkioDeviceWriteBps": [],
+            "BlkioDeviceReadIOps": [],
+            "BlkioDeviceWriteIOps": [],
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": [],
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "Storage": {
+            "RootFS": {
+                "Snapshot": {
+                    "Name": "overlayfs"
+                }
+            }
+        },
+        "Mounts": [],
+        "Config": {
+            "Hostname": "2dbe0ccc7df9",
+            "Domainname": "",
+            "User": "conpot",
+            "AttachStdin": false,
+            "AttachStdout": false,
+            "AttachStderr": false,
+            "ExposedPorts": {
+                "5020/tcp": {},
+                "8800/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "USER=conpot"
+            ],
+            "Cmd": [
+                "/home/conpot/.local/bin/conpot",
+                "--template",
+                "default",
+                "--logfile",
+                "/var/log/conpot/conpot.log",
+                "-f",
+                "--temp_dir",
+                "/tmp"
+            ],
+            "Image": "honeynet/conpot@sha256:cd93e88d9e44b020db691fc4c75cb29e76b5e90ddbc408aca26e6c78c5646976",
+            "Volumes": null,
+            "WorkingDir": "/home/conpot",
+            "Entrypoint": null,
+            "Labels": {}
+        },
+        "NetworkSettings": {
+            "SandboxID": "ed9955f2221bf1a581377cfc4f4561c249f3e21be5f13198783204a6e8434088",
+            "SandboxKey": "/var/run/docker/netns/ed9955f2221b",
+            "Ports": {
+                "5020/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "5020"
+                    }
+                ],
+                "8800/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "8800"
+                    }
+                ]
+            },
+            "Networks": {
+                "scadanet": {
+                    "IPAMConfig": {
+                        "IPv4Address": "172.30.0.30"
+                    },
+                    "Links": null,
+                    "Aliases": null,
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "6480cf165b850eba31ca6c52420f1d7e56915797508d7eb56a006a54dd70fe48",
+                    "EndpointID": "7d47a9db173cc72e8bc671ca2a87e0c165b0b32545e417c79fe8733d85d2e933",
+                    "Gateway": "172.30.0.1",
+                    "IPAddress": "172.30.0.30",
+                    "MacAddress": "b6:7e:a4:db:f7:b3",
+                    "IPPrefixLen": 24,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "conpot",
+                        "2dbe0ccc7df9"
+                    ]
+                }
+            }
+        },
+        "ImageManifestDescriptor": {
+            "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+            "digest": "sha256:cd93e88d9e44b020db691fc4c75cb29e76b5e90ddbc408aca26e6c78c5646976",
+            "size": 2201,
+            "platform": {
+                "architecture": "amd64",
+                "os": "linux"
+            }
+        }
+    }
+]

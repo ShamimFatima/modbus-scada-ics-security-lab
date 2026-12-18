@@ -1,0 +1,238 @@
+[
+    {
+        "Id": "524c37a1985c7345a240061c48d47c2bda7ebf9e50b61c73431bfcb14198e348",
+        "Created": "2026-12-18T09:26:30.845106097Z",
+        "Path": "./start_openplc.sh",
+        "Args": [],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 39239,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-18T09:26:31.598886091Z",
+            "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "Image": "sha256:a651600d8eb74efd4e24143484a162380ac0c47495ac7296ee507ebbd9275936",
+        "ResolvConfPath": "/var/lib/docker/containers/524c37a1985c7345a240061c48d47c2bda7ebf9e50b61c73431bfcb14198e348/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/524c37a1985c7345a240061c48d47c2bda7ebf9e50b61c73431bfcb14198e348/hostname",
+        "HostsPath": "/var/lib/docker/containers/524c37a1985c7345a240061c48d47c2bda7ebf9e50b61c73431bfcb14198e348/hosts",
+        "LogPath": "/var/lib/docker/containers/524c37a1985c7345a240061c48d47c2bda7ebf9e50b61c73431bfcb14198e348/524c37a1985c7345a240061c48d47c2bda7ebf9e50b61c73431bfcb14198e348-json.log",
+        "Name": "/openplc",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "docker-default",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": null,
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "scadanet",
+            "PortBindings": {
+                "502/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "502"
+                    }
+                ],
+                "8080/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "8080"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "unless-stopped",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                24,
+                72
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": [],
+            "DnsSearch": [],
+            "ExtraHosts": null,
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": [],
+            "BlkioDeviceReadBps": [],
+            "BlkioDeviceWriteBps": [],
+            "BlkioDeviceReadIOps": [],
+            "BlkioDeviceWriteIOps": [],
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": [],
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "Storage": {
+            "RootFS": {
+                "Snapshot": {
+                    "Name": "overlayfs"
+                }
+            }
+        },
+        "Mounts": [
+            {
+                "Type": "volume",
+                "Name": "c51736586793e4a39309dcb624bb72451d4035232a323abc62b01144ab134259",
+                "Source": "/var/lib/docker/volumes/c51736586793e4a39309dcb624bb72451d4035232a323abc62b01144ab134259/_data",
+                "Destination": "/docker_persistent",
+                "Driver": "local",
+                "Mode": "",
+                "RW": true,
+                "Propagation": ""
+            }
+        ],
+        "Config": {
+            "Hostname": "524c37a1985c",
+            "Domainname": "",
+            "User": "",
+            "AttachStdin": false,
+            "AttachStdout": false,
+            "AttachStderr": false,
+            "ExposedPorts": {
+                "502/tcp": {},
+                "8080/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+            ],
+            "Cmd": null,
+            "Image": "openplc:v3",
+            "Volumes": {
+                "/docker_persistent": {}
+            },
+            "WorkingDir": "/workdir",
+            "Entrypoint": [
+                "./start_openplc.sh"
+            ],
+            "Labels": {}
+        },
+        "NetworkSettings": {
+            "SandboxID": "65bacdbab5ce68dd6c01ee82c5532c30a78241050d6d381a5f77d895ec73586f",
+            "SandboxKey": "/var/run/docker/netns/65bacdbab5ce",
+            "Ports": {
+                "502/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "502"
+                    }
+                ],
+                "8080/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "8080"
+                    }
+                ]
+            },
+            "Networks": {
+                "scadanet": {
+                    "IPAMConfig": {
+                        "IPv4Address": "172.30.0.10"
+                    },
+                    "Links": null,
+                    "Aliases": null,
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "6480cf165b850eba31ca6c52420f1d7e56915797508d7eb56a006a54dd70fe48",
+                    "EndpointID": "ae33acfab9845672fbd1c37af6781084dfaf399a3c401b4ae0cd9f22d633eac6",
+                    "Gateway": "172.30.0.1",
+                    "IPAddress": "172.30.0.10",
+                    "MacAddress": "82:93:09:55:f3:5f",
+                    "IPPrefixLen": 24,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "openplc",
+                        "524c37a1985c"
+                    ]
+                }
+            }
+        },
+        "ImageManifestDescriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:6fd5d6ff05933a2cf78b294f05948b570184d4670d162a044a9a9a83c5789aad",
+            "size": 1244,
+            "platform": {
+                "architecture": "amd64",
+                "os": "linux"
+            }
+        }
+    }
+]

@@ -1,0 +1,8 @@
+# Nmap 7.94SVN scan initiated Fri Dec 18 09:40:27 2026 as: nmap -sT -p 1502 --script modbus-discover -oN discovery.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00024s latency).
+
+PORT     STATE SERVICE
+1502/tcp open  shivadiscovery
+
+# Nmap done at Fri Dec 18 09:40:27 2026 -- 1 IP address (1 host up) scanned in 0.10 seconds

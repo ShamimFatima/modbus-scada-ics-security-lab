@@ -1,0 +1,219 @@
+[
+    {
+        "Id": "c937508609f777182febccbb60a5b927dac7982c557988c831f73bbcd85e44fb",
+        "Created": "2026-12-18T09:27:43.401737815Z",
+        "Path": "python3",
+        "Args": [
+            "pump_sim.py"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 41275,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-18T09:27:43.725479724Z",
+            "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "Image": "sha256:641359afec08b424237db740d3beb5e7361ef6672c75bd8e942901770f452c57",
+        "ResolvConfPath": "/var/lib/docker/containers/c937508609f777182febccbb60a5b927dac7982c557988c831f73bbcd85e44fb/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/c937508609f777182febccbb60a5b927dac7982c557988c831f73bbcd85e44fb/hostname",
+        "HostsPath": "/var/lib/docker/containers/c937508609f777182febccbb60a5b927dac7982c557988c831f73bbcd85e44fb/hosts",
+        "LogPath": "/var/lib/docker/containers/c937508609f777182febccbb60a5b927dac7982c557988c831f73bbcd85e44fb/c937508609f777182febccbb60a5b927dac7982c557988c831f73bbcd85e44fb-json.log",
+        "Name": "/pumpsim",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "docker-default",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": null,
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "scadanet",
+            "PortBindings": {
+                "502/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "1502"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "unless-stopped",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                24,
+                72
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": [],
+            "DnsSearch": [],
+            "ExtraHosts": null,
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": [],
+            "BlkioDeviceReadBps": [],
+            "BlkioDeviceWriteBps": [],
+            "BlkioDeviceReadIOps": [],
+            "BlkioDeviceWriteIOps": [],
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": [],
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "Storage": {
+            "RootFS": {
+                "Snapshot": {
+                    "Name": "overlayfs"
+                }
+            }
+        },
+        "Mounts": [],
+        "Config": {
+            "Hostname": "c937508609f7",
+            "Domainname": "",
+            "User": "",
+            "AttachStdin": false,
+            "AttachStdout": false,
+            "AttachStderr": false,
+            "ExposedPorts": {
+                "502/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LANG=C.UTF-8",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.12.16",
+                "PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c"
+            ],
+            "Cmd": [
+                "python3",
+                "pump_sim.py"
+            ],
+            "Image": "pump-sim:1.0",
+            "Volumes": null,
+            "WorkingDir": "/app",
+            "Entrypoint": null,
+            "Labels": {}
+        },
+        "NetworkSettings": {
+            "SandboxID": "546e4568fb099e0f7dbeafd5aff58997ec7f54d0d746747222ebf82aaea97c87",
+            "SandboxKey": "/var/run/docker/netns/546e4568fb09",
+            "Ports": {
+                "502/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "1502"
+                    }
+                ]
+            },
+            "Networks": {
+                "scadanet": {
+                    "IPAMConfig": {
+                        "IPv4Address": "172.30.0.20"
+                    },
+                    "Links": null,
+                    "Aliases": null,
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "6480cf165b850eba31ca6c52420f1d7e56915797508d7eb56a006a54dd70fe48",
+                    "EndpointID": "8d56ab6c8313e9853c6f73bf8054dd40559934a6692e7600c7073f7a8dd9124c",
+                    "Gateway": "172.30.0.1",
+                    "IPAddress": "172.30.0.20",
+                    "MacAddress": "ba:5c:6d:04:1e:db",
+                    "IPPrefixLen": 24,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "pumpsim",
+                        "c937508609f7"
+                    ]
+                }
+            }
+        },
+        "ImageManifestDescriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:43abbf0a38c1c3bdc65c83a1645eaf939bf393179f3ab3b5d57be9ba88663dfd",
+            "size": 1622,
+            "platform": {
+                "architecture": "amd64",
+                "os": "linux"
+            }
+        }
+    }
+]

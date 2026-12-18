@@ -1,0 +1,32 @@
+# Nmap 7.98 scan initiated Fri Dec 18 09:33:56 2026 as: /usr/bin/nmap -Pn -n -sT -p502 --script +modbus-discover --script-timeout 10s --host-timeout 15s -oN - 172.30.0.20
+Nmap scan report for 172.30.0.20
+Host is Nmap scan report for openplc.scadanet (172.30.0.10)
+Nmap scan report for openplc.scadanet (172.30.0.10)
+Host is up (0.000013s latency).
+
+PORT    STATE  SERVICE
+502/tcp closed mbap
+Host is up (0.000013s latency).
+
+PORT    STATE  SERVICE
+502/tcp closed mbap
+MAC Address: 82:93:09:55:F3:5F (Unknown)
+
+Nmap scan report for pumpsim.scadanet (172.30.0.20)
+MAC Address: 82:93:09:55:F3:5F (Unknown)
+
+Nmap scan report for pumpsim.scadanet (172.30.0.20)
+Host is up (0.000084s latency).
+
+PORT    STATE SERVICE
+502/tcp open  mbap
+Host is up (0.000084s latency).
+
+PORT    STATE SERVICE
+502/tcp open  mbap
+MAC Address: BA:5C:6D:04:1E:DB (Unknown)
+
+MAC Address: BA:5C:6D:04:1E:DB (Unknown)
+
+# Nmap done at Fri Dec 18 09:40:26 2026 -- 2 IP addresses (2 hosts up) scanned in 738.72 seconds
+Nmap done: 2 IP addresses (2 hosts up) scanned in 738.72 seconds

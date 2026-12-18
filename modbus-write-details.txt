@@ -1,0 +1,232 @@
+Frame 8: 78 bytes on wire (624 bits), 78 bytes captured (624 bits) on interface lo, id 0
+    Section number: 1
+    Interface id: 0 (lo)
+        Interface name: lo
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Dec 18, 2026 09:37:16.201908537 UTC
+    UTC Arrival Time: Dec 18, 2026 09:37:16.201908537 UTC
+    Epoch Arrival Time: 1797586636.201908537
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.000284126 seconds]
+    [Time delta from previous displayed frame: 0.000000000 seconds]
+    [Time since reference or first frame: 0.002098084 seconds]
+    Frame Number: 8
+    Frame Length: 78 bytes (624 bits)
+    Capture Length: 78 bytes (624 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:tcp:mbtcp:modbus]
+Ethernet II, Src: 00:00:00_00:00:00 (00:00:00:00:00:00), Dst: 00:00:00_00:00:00 (00:00:00:00:00:00)
+    Destination: 00:00:00_00:00:00 (00:00:00:00:00:00)
+        Address: 00:00:00_00:00:00 (00:00:00:00:00:00)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: 00:00:00_00:00:00 (00:00:00:00:00:00)
+        Address: 00:00:00_00:00:00 (00:00:00:00:00:00)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 127.0.0.1, Dst: 127.0.0.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 64
+    Identification: 0xa4ab (42155)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: TCP (6)
+    Header Checksum: 0x980a [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 127.0.0.1
+    Destination Address: 127.0.0.1
+Transmission Control Protocol, Src Port: 37298, Dst Port: 1502, Seq: 13, Ack: 12, Len: 12
+    Source Port: 37298
+    Destination Port: 1502
+    [Stream index: 0]
+    [Conversation completeness: Incomplete, DATA (15)]
+        ..0. .... = RST: Absent
+        ...0 .... = FIN: Absent
+        .... 1... = Data: Present
+        .... .1.. = ACK: Present
+        .... ..1. = SYN-ACK: Present
+        .... ...1 = SYN: Present
+        [Completeness Flags: ··DASS]
+    [TCP Segment Len: 12]
+    Sequence Number: 13    (relative sequence number)
+    Sequence Number (raw): 1725875764
+    [Next Sequence Number: 25    (relative sequence number)]
+    Acknowledgment Number: 12    (relative ack number)
+    Acknowledgment number (raw): 1678027068
+    1000 .... = Header Length: 32 bytes (8)
+    Flags: 0x018 (PSH, ACK)
+        000. .... .... = Reserved: Not set
+        ...0 .... .... = Accurate ECN: Not set
+        .... 0... .... = Congestion Window Reduced: Not set
+        .... .0.. .... = ECN-Echo: Not set
+        .... ..0. .... = Urgent: Not set
+        .... ...1 .... = Acknowledgment: Set
+        .... .... 1... = Push: Set
+        .... .... .0.. = Reset: Not set
+        .... .... ..0. = Syn: Not set
+        .... .... ...0 = Fin: Not set
+        [TCP Flags: ·······AP···]
+    Window: 128
+    [Calculated window size: 65536]
+    [Window size scaling factor: 512]
+    Checksum: 0xfe34 [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    Options: (12 bytes), No-Operation (NOP), No-Operation (NOP), Timestamps
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - Timestamps
+            Kind: Time Stamp Option (8)
+            Length: 10
+            Timestamp value: 3727496079: TSval 3727496079, TSecr 3648931294
+            Timestamp echo reply: 3648931294
+    [Timestamps]
+        [Time since first frame in this TCP stream: 0.002098084 seconds]
+        [Time since previous frame in this TCP stream: 0.000284126 seconds]
+    [SEQ/ACK analysis]
+        [iRTT: 0.000039203 seconds]
+        [Bytes in flight: 12]
+        [Bytes sent since last PSH flag: 12]
+    TCP payload (12 bytes)
+    [PDU Size: 12]
+Modbus/TCP
+    [Expert Info (Warning/Protocol): Cannot classify packet type. Try setting Modbus/TCP Port preference to this destination or source port]
+        [Cannot classify packet type. Try setting Modbus/TCP Port preference to this destination or source port]
+        [Severity level: Warning]
+        [Group: Protocol]
+    Transaction Identifier: 2
+    Protocol Identifier: 0
+    Length: 6
+    Unit Identifier: 1
+Modbus
+    .000 0110 = Function Code: Write Single Register (6)
+
+Frame 9: 78 bytes on wire (624 bits), 78 bytes captured (624 bits) on interface lo, id 0
+    Section number: 1
+    Interface id: 0 (lo)
+        Interface name: lo
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Dec 18, 2026 09:37:16.203012957 UTC
+    UTC Arrival Time: Dec 18, 2026 09:37:16.203012957 UTC
+    Epoch Arrival Time: 1797586636.203012957
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.001104420 seconds]
+    [Time delta from previous displayed frame: 0.001104420 seconds]
+    [Time since reference or first frame: 0.003202504 seconds]
+    Frame Number: 9
+    Frame Length: 78 bytes (624 bits)
+    Capture Length: 78 bytes (624 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:tcp:mbtcp:modbus]
+Ethernet II, Src: 00:00:00_00:00:00 (00:00:00:00:00:00), Dst: 00:00:00_00:00:00 (00:00:00:00:00:00)
+    Destination: 00:00:00_00:00:00 (00:00:00:00:00:00)
+        Address: 00:00:00_00:00:00 (00:00:00:00:00:00)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: 00:00:00_00:00:00 (00:00:00:00:00:00)
+        Address: 00:00:00_00:00:00 (00:00:00:00:00:00)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 127.0.0.1, Dst: 127.0.0.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 64
+    Identification: 0xa7b2 (42930)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: TCP (6)
+    Header Checksum: 0x9503 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 127.0.0.1
+    Destination Address: 127.0.0.1
+Transmission Control Protocol, Src Port: 1502, Dst Port: 37298, Seq: 12, Ack: 25, Len: 12
+    Source Port: 1502
+    Destination Port: 37298
+    [Stream index: 0]
+    [Conversation completeness: Incomplete, DATA (15)]
+        ..0. .... = RST: Absent
+        ...0 .... = FIN: Absent
+        .... 1... = Data: Present
+        .... .1.. = ACK: Present
+        .... ..1. = SYN-ACK: Present
+        .... ...1 = SYN: Present
+        [Completeness Flags: ··DASS]
+    [TCP Segment Len: 12]
+    Sequence Number: 12    (relative sequence number)
+    Sequence Number (raw): 1678027068
+    [Next Sequence Number: 24    (relative sequence number)]
+    Acknowledgment Number: 25    (relative ack number)
+    Acknowledgment number (raw): 1725875776
+    1000 .... = Header Length: 32 bytes (8)
+    Flags: 0x018 (PSH, ACK)
+        000. .... .... = Reserved: Not set
+        ...0 .... .... = Accurate ECN: Not set
+        .... 0... .... = Congestion Window Reduced: Not set
+        .... .0.. .... = ECN-Echo: Not set
+        .... ..0. .... = Urgent: Not set
+        .... ...1 .... = Acknowledgment: Set
+        .... .... 1... = Push: Set
+        .... .... .0.. = Reset: Not set
+        .... .... ..0. = Syn: Not set
+        .... .... ...0 = Fin: Not set
+        [TCP Flags: ·······AP···]
+    Window: 128
+    [Calculated window size: 65536]
+    [Window size scaling factor: 512]
+    Checksum: 0xfe34 [unverified]
+    [Checksum Status: Unverified]
+    Urgent Pointer: 0
+    Options: (12 bytes), No-Operation (NOP), No-Operation (NOP), Timestamps
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - No-Operation (NOP)
+            Kind: No-Operation (1)
+        TCP Option - Timestamps
+            Kind: Time Stamp Option (8)
+            Length: 10
+            Timestamp value: 3648931296: TSval 3648931296, TSecr 3727496079
+            Timestamp echo reply: 3727496079
+    [Timestamps]
+        [Time since first frame in this TCP stream: 0.003202504 seconds]
+        [Time since previous frame in this TCP stream: 0.001104420 seconds]
+    [SEQ/ACK analysis]
+        [This is an ACK to the segment in frame: 8]
+        [The RTT to ACK the segment was: 0.001104420 seconds]
+        [iRTT: 0.000039203 seconds]
+        [Bytes in flight: 12]
+        [Bytes sent since last PSH flag: 12]
+    TCP payload (12 bytes)
+    [PDU Size: 12]
+Modbus/TCP
+    [Expert Info (Warning/Protocol): Cannot classify packet type. Try setting Modbus/TCP Port preference to this destination or source port]
+        [Cannot classify packet type. Try setting Modbus/TCP Port preference to this destination or source port]
+        [Severity level: Warning]
+        [Group: Protocol]
+    Transaction Identifier: 2
+    Protocol Identifier: 0
+    Length: 6
+    Unit Identifier: 1
+Modbus
+    .000 0110 = Function Code: Write Single Register (6)
+
